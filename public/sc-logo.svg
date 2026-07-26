@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <circle cx="32" cy="32" r="31" fill="#FFFFFF" stroke="#C49A2C" stroke-width="2"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#C49A2C" stroke-width="0.5" opacity="0.4"/>
+  <text x="32" y="38" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="22" fill="#C49A2C" letter-spacing="1">SC</text>
+</svg>
